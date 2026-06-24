@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ShopEasy E-Commerce</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<div class="login-container" id="loginBox">
+
+<h1>🛒 ShopEasy</h1>
+<p>Online Shopping Website</p>
+
+<input id="username" placeholder="Enter Username">
+
+<select id="role">
+<option>User</option>
+<option>Admin</option>
+</select>
+
+<button onclick="login()">Login</button>
+
+</div>
+
+
+
+<div id="app" style="display:none">
+
+
+<nav>
+
+<h1>🛒 ShopEasy</h1>
+
+</nav>
+
+
+<h2>Welcome <span id="user"></span> 👋</h2>
+
+
+<h2>Our Products</h2>
+
+
+<div id="products"></div>
+
+
+
+<h2>🛍 Cart</h2>
+
+<div id="cart"></div>
+
+
+<button onclick="checkout()">Checkout</button>
+
+
+
+<div id="adminPanel" style="display:none">
+
+
+<h2>Admin Add Product</h2>
+
+<input id="pname" placeholder="Product name">
+
+<input id="pprice" placeholder="Price">
+
+
+<button onclick="addProduct()">
+Add Product
+</button>
+
+
+</div>
+
+
+
+<h2>📦 Orders</h2>
+
+<div id="orders"></div>
+
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
